@@ -20,9 +20,10 @@ uv run --no-sync web-info-extractor https://example.com/
 
 ```python
 from web_info_extractor import parse_html
-info = parse_html('<title>Demo</title><a href="/docs">Docs</a>', 'https://example.com/')
-assert info.title == 'Demo'
-assert info.links == ['https://example.com/docs']
+
+info = parse_html('<title>Demo</title><a href="/docs">Docs</a>', "https://example.com/")
+assert info.title == "Demo"
+assert info.links == ["https://example.com/docs"]
 assert info.link_count == 1
 ```
 
