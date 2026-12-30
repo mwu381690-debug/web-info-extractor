@@ -41,8 +41,7 @@ uv run --no-sync pre-commit run --all-files
 可能无法读取 editable 安装的 UTF-8 .pth，故推荐使用上面的非 editable 安装。
 更改源码后重新 `uv sync --reinstall-package web-info-extractor --no-editable`。
 
-项目由 Codex 辅助开发、测试和整理；学生仍需阅读代码、测试与依赖分析，
-能解释实现后再作为个人作业使用。项目使用 MIT 许可证。
+项目使用 MIT 许可证，见 LICENSE。
 
 ## 打包和容器
 
