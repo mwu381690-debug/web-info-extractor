@@ -74,7 +74,9 @@ class WebInfoExtractor:
 def main() -> None:
     import argparse
 
-    parser = argparse.ArgumentParser(description="Extract a page title and HTTP(S) links")
+    parser = argparse.ArgumentParser(
+        description="Extract a page title and HTTP(S) links"
+    )
     parser.add_argument("url")
     args = parser.parse_args()
     try:
